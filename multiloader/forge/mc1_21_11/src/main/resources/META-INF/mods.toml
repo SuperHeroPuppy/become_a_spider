@@ -1,0 +1,36 @@
+# See https://docs.minecraftforge.net/en/1.21.x/gettingstarted/modfiles/#modstoml
+# There are lots of things you can do with the mods.toml, and not all fields are included with this MDK
+# References: https://github.com/MinecraftForge/MDKExamples
+
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/SuperHeroPuppy/become_a_spider/issues"
+clientSideOnly=true
+
+[[mods]]
+modId="become_a_spider"
+version="1.0.0"
+displayName="Become a Spider"
+
+displayURL="https://github.com/SuperHeroPuppy/become_a_spider"
+
+#credits="" #optional
+authors="SuperHeroPuppy" #optional
+#displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
+
+description='''Adds the /spider client command, which toggles Minecraft's built-in spider vision shader.'''
+
+[[dependencies.become_a_spider]] #recommended
+    modId="forge"
+    mandatory=true
+    versionRange="[61,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.become_a_spider]] #recommended
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.11,1.22,)"
+    ordering="NONE"
+    side="CLIENT"

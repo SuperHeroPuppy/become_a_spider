@@ -1,0 +1,35 @@
+name: Build all versions
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Remember Java 25 location
+        id: java25-path
+        shell: pwsh
+        run: '"path=$env:JAVA_HOME" >> $env:GITHUB_OUTPUT'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build and collect every target
+        shell: pwsh
+        run: ./build-all.ps1 -Java21Home $env:JAVA_HOME -Java25Home '${{ steps.java25-path.outputs.path }}'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: become-a-spider-all-loaders
+          path: releases/*.jar

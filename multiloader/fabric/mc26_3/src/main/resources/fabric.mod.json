@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "become_a_spider",
+  "version": "${version}",
+  "name": "Become a Spider",
+  "description": "Adds /spider to toggle Minecraft's spider vision shader.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.superheropuppy.becomeaspider.BecomeASpiderFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

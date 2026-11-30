@@ -1,0 +1,6 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.19.6' }
+ext.minecraft_version = '26.1.2'
+ext.fabric_api_version = '0.155.3+26.1.2'
+ext.java_version = 25
+apply from: '../common.gradle'
+loom.accessWidenerPath = file('src/main/resources/become_a_spider.accesswidener')
