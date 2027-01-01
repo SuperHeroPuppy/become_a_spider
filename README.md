@@ -17,6 +17,8 @@ Source: https://github.com/SuperHeroPuppy/become_a_spider
 | 26.1.2 | Yes | Yes | Yes | Yes |
 | 26.2 | Yes | Yes | Yes | Yes |
 | 26.3 | Yes | Yes | Yes | Yes |
+| 26.4 | Yes | Yes | Yes | Yes |
+| 26.4.1 | Yes | Yes | Yes | Yes |
 
 \* Forge and the legacy 1.20.1 NeoForge fork share one compatible artifact.
 Fabric and Quilt also share one artifact for each Minecraft version.
@@ -30,7 +32,7 @@ JDK directories, then run:
 .\build-all.ps1
 ```
 
-All 20 distributable JARs are collected in `releases/`. To collect already-built
+All 26 distributable JARs are collected in `releases/`. To collect already-built
 artifacts without rebuilding them, run `.\build-all.ps1 -SkipBuild`.
 
 Individual projects live under `multiloader/fabric`, `multiloader/neoforge`, and

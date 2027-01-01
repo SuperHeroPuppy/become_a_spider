@@ -17,19 +17,25 @@ $targets = @(
     @{ Project='multiloader/fabric/mc26_1_2'; Family='fabric'; Java=25; Jar='become_a_spider-26.1.2-fabric-quilt-1.0.0.jar'; Release='become_a_spider-26.1.2-fabric-quilt-1.0.0.jar' },
     @{ Project='multiloader/fabric/mc26_2'; Family='fabric'; Java=25; Jar='become_a_spider-26.2-fabric-quilt-1.0.0.jar'; Release='become_a_spider-26.2-fabric-quilt-1.0.0.jar' },
     @{ Project='multiloader/fabric/mc26_3'; Family='fabric'; Java=25; Jar='become_a_spider-26.3-fabric-quilt-1.0.0.jar'; Release='become_a_spider-26.3-fabric-quilt-1.0.0.jar' },
+    @{ Project='multiloader/fabric/mc26_4'; Family='fabric'; Java=25; Jar='become_a_spider-26.4-fabric-quilt-1.0.0.jar'; Release='become_a_spider-26.4-fabric-quilt-1.0.0.jar' },
+    @{ Project='multiloader/fabric/mc26_4_1'; Family='fabric'; Java=25; Jar='become_a_spider-26.4.1-fabric-quilt-1.0.0.jar'; Release='become_a_spider-26.4.1-fabric-quilt-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc1_21_1'; Family='neoforge'; Java=21; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-1.21.1-neoforge-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc1_21_8'; Family='neoforge'; Java=21; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-1.21.8-neoforge-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc1_21_11'; Family='neoforge'; Java=21; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-1.21.11-neoforge-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc26_1_2'; Family='neoforge'; Java=25; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-26.1.2-neoforge-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc26_2'; Family='neoforge'; Java=25; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-26.2-neoforge-1.0.0.jar' },
     @{ Project='multiloader/neoforge/mc26_3'; Family='neoforge'; Java=25; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-26.3-neoforge-1.0.0.jar' },
+    @{ Project='multiloader/neoforge/mc26_4'; Family='neoforge'; Java=25; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-26.4-neoforge-1.0.0.jar' },
+    @{ Project='multiloader/neoforge/mc26_4_1'; Family='neoforge'; Java=25; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-26.4.1-neoforge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc1_20_1'; Family='forge'; Java=21; Jar='become_a_spider-1.0.0.jar'; Release='become_a_spider-1.20.1-forge-neoforge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc1_21_1'; Family='forge'; Java=21; Jar='become_a_spider-1.21.1-forge-1.0.0.jar'; Release='become_a_spider-1.21.1-forge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc1_21_8'; Family='forge'; Java=21; Jar='become_a_spider-1.21.8-forge-1.0.0.jar'; Release='become_a_spider-1.21.8-forge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc1_21_11'; Family='forge'; Java=21; Jar='become_a_spider-1.21.11-forge-1.0.0.jar'; Release='become_a_spider-1.21.11-forge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc26_1_2'; Family='forge'; Java=25; Jar='become_a_spider-26.1.2-forge-1.0.0.jar'; Release='become_a_spider-26.1.2-forge-1.0.0.jar' },
     @{ Project='multiloader/forge/mc26_2'; Family='forge'; Java=25; Jar='become_a_spider-26.2-forge-1.0.0.jar'; Release='become_a_spider-26.2-forge-1.0.0.jar' },
-    @{ Project='multiloader/forge/mc26_3'; Family='forge'; Java=25; Jar='become_a_spider-26.3-forge-1.0.0.jar'; Release='become_a_spider-26.3-forge-1.0.0.jar' }
+    @{ Project='multiloader/forge/mc26_3'; Family='forge'; Java=25; Jar='become_a_spider-26.3-forge-1.0.0.jar'; Release='become_a_spider-26.3-forge-1.0.0.jar' },
+    @{ Project='multiloader/forge/mc26_4'; Family='forge'; Java=25; Jar='become_a_spider-26.4-forge-1.0.0.jar'; Release='become_a_spider-26.4-forge-1.0.0.jar' },
+    @{ Project='multiloader/forge/mc26_4_1'; Family='forge'; Java=25; Jar='become_a_spider-26.4.1-forge-1.0.0.jar'; Release='become_a_spider-26.4.1-forge-1.0.0.jar' }
 )
 
 function Find-CachedJdk([int]$major) {
